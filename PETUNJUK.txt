@@ -1,0 +1,12 @@
+PORTOFOLIO MELKIAS — MEL.DESIGN
+
+Cara melihat:
+1. Ekstrak file ZIP ini.
+2. Buka folder Melkias_Portfolio_Web.
+3. Klik dua kali index.html untuk membuka website di browser.
+
+PENTING:
+- Jangan pisahkan index.html dari folder assets.
+- Semua foto profil dan 13 karya sudah disertakan.
+- Website responsif untuk desktop dan ponsel.
+- Untuk mengunggah ke hosting, unggah index.html dan folder assets secara bersamaan.
